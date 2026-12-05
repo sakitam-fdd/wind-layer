@@ -47,7 +47,7 @@
     "eslint": "^8.57.1",
     "prettier": "^3.10.1",
     "turbo": "^2.11.12",
-    "terser": "^5.51.2",
+    "terser": "^5.51.3",
     "typescript": "~5.4.5",
     "typedoc": "^0.25.12",
     "typedoc-plugin-markdown": "^3.17.1",
